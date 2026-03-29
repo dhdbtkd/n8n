@@ -1,0 +1,8 @@
+FROM alpine:3.23 AS ffmpeg-source
+RUN apk add --no-cache ffmpeg
+
+FROM n8nio/runners:latest
+COPY --from=ffmpeg-source /usr/bin/ffmpeg /usr/bin/ffmpeg
+COPY --from=ffmpeg-source /usr/lib/libav* /usr/lib/
+COPY --from=ffmpeg-source /usr/lib/libsw* /usr/lib/
+COPY --from=ffmpeg-source /usr/lib/libpostproc* /usr/lib/

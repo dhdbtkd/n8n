@@ -1,0 +1,43 @@
+# 환경 변수 및 민감 정보
+.env
+.env.local
+.env.*.local
+
+# n8n 워크플로우 (credential ID, chat ID 등 개인정보 포함)
+*.json
+
+# 자주 쓰이는 설정 파일 예외
+!package.json
+!package-lock.json
+!yarn.lock
+!tsconfig.json
+!tsconfig.*.json
+!jsconfig.json
+!.eslintrc.json
+!.prettierrc.json
+!.babelrc.json
+!babel.config.json
+!jest.config.json
+!vitest.config.json
+!next.config.json
+!nuxt.config.json
+!vite.config.json
+!webpack.config.json
+!rollup.config.json
+!lerna.json
+!nx.json
+!turbo.json
+!.stylelintrc.json
+!.commitlintrc.json
+!.renovaterc.json
+!devcontainer.json
+!.devcontainer.json
+
+# 인증서 및 키
+*.key
+*.pem
+*.cert
+*.crt
+
+# 기타
+.DS_Store
